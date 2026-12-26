@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>a little something for you</title>
-<meta name="claude:search" content="A playful notebook-style page to give someone you recently met. Open the note, pick favorites, shake a jar for compliments, and choose whether to video call.">
+<meta name="claude:search" content="A playful notebook-style page to give someone you recently met. Open the note, pick favorites, shake a jar for compliments, and choose whether to sleepcall.">
 <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#fbfdff;--line:#d5e4f5;--ink:#22336b;--pink:#e8517e;--note:#fff1a8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -45,7 +45,27 @@ const nice = [
   "I’m glad we met",
   "your smile gets a 10/10 from the judges",
   "if you were closer, I’d share my fries. some of them.",
-  "I want to hear more of your stories"
+  "I want to hear more of your stories",
+  "you have a really pretty smile",
+  "you’re cute, just saying",
+  "your laugh is my new favorite sound (when I get to hear it)",
+  "you make chatting feel easy",
+  "you’re sweeter than milk tea",
+  "you’re fun to talk to, 100/100",
+  "you have good vibes, certified",
+  "my day gets better when you message",
+  "you’re pretty, inside and out",
+  "you’re kind, and it shows",
+  "you’re interesting, tell me more",
+  "you’re the good kind of distraction",
+  "your replies make me smile at my phone like a weirdo",
+  "you’re one of a kind",
+  "you deserve a good day today",
+  "even from far away, you’re a mood booster",
+  "you’re adorable and you probably know it",
+  "I like how you’re just you",
+  "meeting you was a nice plot twist",
+  "you’re worth staying up a little late for"
 ];
 let last = -1;
 
@@ -78,7 +98,7 @@ function shake(){
   hearts(4);
 }
 function last_q(){
-  show(`<h2>you’re far away (sad), so… want to video call sometime?</h2>
+  show(`<h2>you’re far away (sad), so… are you okay with a sleepcall sometime?</h2>
   <p>honest answer only, both are okay</p>
   ${btn('yes, sure!','done(true)')}${btn('not right now','done(false)')}`);
 }
